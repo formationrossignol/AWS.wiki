@@ -1,10 +1,7 @@
-## 🎯 Objectifs
+## Objectifs
 - **Créer un VPC AWS** avec Terraform.
 - **Déployer un réseau public et privé**.
 - **Configurer un Bastion Host pour l'accès SSH**.
-- **Remplacer NAT Gateway (payant) par une instance NAT EC2 gratuite**.
-- **Éviter Load Balancer et Peering Connection (payants)**.
-- **Utiliser un VPN OpenVPN auto-hébergé au lieu d'AWS VPN (payant)**.
 ---
 
 ## Architecture AWS du TP
