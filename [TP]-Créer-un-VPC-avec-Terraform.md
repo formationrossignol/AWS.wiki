@@ -8,7 +8,7 @@
 ```mermaid
 graph TD
   subgraph VPC["🌐 VPC principal"]
-    IGW["🌍 Internet Gateway"] --> RT-Pub["📌 Route Table publique"]
+    IGW["🌍 Internet gateway"] --> RT-Pub["📌 Route table publique"]
 
     subgraph Public["🏢 Réseau public"]
       Public1["🌐 Public subnet 1"]
