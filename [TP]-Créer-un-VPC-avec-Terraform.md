@@ -32,9 +32,9 @@ terraform-aws-vpc-free/
 │── provider.tf        # Configuration du provider AWS
 │── variables.tf       # Définition des variables Terraform
 │── vpc.tf             # Définition du VPC et des sous-réseaux
-│── igw.tf             # Configuration de l'Internet Gateway
-│── nat.tf             # Déploiement d'une instance NAT gratuite
-│── bastion.tf         # Déploiement du Bastion Host
+│── igw.tf             # Configuration de l'internet Gateway
+│── nat.tf             # Déploiement d'une instance NAT
+│── bastion.tf         # Déploiement du bastion Host
 │── instance.tf        # Déploiement d'une instance privée
 │── outputs.tf         # Définition des outputs Terraform
 │── terraform.tfvars   # Valeurs des variables (à créer)
