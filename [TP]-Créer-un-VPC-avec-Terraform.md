@@ -7,28 +7,28 @@
 ## Architecture AWS du TP
 ```mermaid
 graph TD
-  subgraph VPC["🌐 VPC Principal (Gratuit)"]
-    IGW["🌍 Internet Gateway"] --> RT-Pub["📌 Route Table Publique"]
+  subgraph VPC["🌐 VPC principal"]
+    IGW["🌍 Internet Gateway"] --> RT-Pub["📌 Route Table publique"]
 
-    subgraph Public["🏢 Réseau Public"]
-      Public1["🌐 Public Subnet 1"]
-      BH["💻 Bastion Host (SSH)"]
+    subgraph Public["🏢 Réseau public"]
+      Public1["🌐 Public subnet 1"]
+      BH["💻 Bastion host (SSH)"]
     end
 
     subgraph Private["🔒 Réseau Privé"]
       Private1["🔐 Private Subnet 1"]
-      NATInstance["🛡️ NAT Instance (EC2)"]
-      EC2_Private["🖥️ Instance Privée"]
+      NATInstance["🛡️ NAT instance (EC2)"]
+      EC2_Private["🖥️ Instance privée"]
     end
 
-    NATInstance -->|Trafic Sortant| Private1
-    BH -->|Accès SSH Sécurisé| Private1
+    NATInstance -->|Trafic sortant| Private1
+    BH -->|Accès SSH sécurisé| Private1
   end
 ```
 ---
 ## Structure du Projet
 ```
-terraform-aws-vpc-free/
+terraform-aws-vpc/
 │── provider.tf        # Configuration du provider AWS
 │── variables.tf       # Définition des variables Terraform
 │── vpc.tf             # Définition du VPC et des sous-réseaux
