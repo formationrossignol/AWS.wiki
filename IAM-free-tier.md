@@ -614,7 +614,7 @@ S3-Project-Buckets-Manager
 Description :
 
 ```txt
-Permet de gérer uniquement les buckets S3 dont le nom commence par projet-
+Permet de gerer uniquement les buckets S3 dont le nom commence par projet-
 ```
 
 4. Cliquez sur Create policy
