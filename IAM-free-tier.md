@@ -812,6 +812,7 @@ Remplacez par l'ID du compte qui pourra assumer ce rôle.
 Options :
 
 Require external ID : Décoché pour ce TP
+
 Require MFA : Coché (recommandé)
 
 4. Next
