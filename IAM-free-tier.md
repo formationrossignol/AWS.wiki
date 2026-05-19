@@ -765,7 +765,7 @@ Lambda-Basic-Execution-Role
 Description :
 
 ```txt
-Rôle de base pour exécution Lambda avec logs CloudWatch
+Role de base pour exécution Lambda avec logs CloudWatch
 ```
 
 6. Create role
