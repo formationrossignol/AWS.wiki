@@ -1,4 +1,4 @@
-# TP AWS Free Tier — Déployer une base de données RDS MySQL
+# TP AWS Free Tier : Déployer une base de données RDS MySQL
 
 # Objectif
 
@@ -14,7 +14,7 @@ Déployer une base de données MySQL sur AWS RDS en utilisant uniquement les res
 
 ---
 
-# Étape 1 — Ouvrir le service RDS
+# Étape 1 : Ouvrir le service RDS
 
 1. Aller dans :
    - AWS Console
@@ -26,14 +26,14 @@ Déployer une base de données MySQL sur AWS RDS en utilisant uniquement les res
 
 ---
 
-# Étape 2 — Choisir la méthode de création
+# Étape 2 : Choisir la méthode de création
 
 1. Sélectionner :
    - **Standard create**
 
 ---
 
-# Étape 3 — Choisir le moteur de base de données
+# Étape 3 : Choisir le moteur de base de données
 
 1. Sélectionner :
    - **MySQL**
@@ -42,14 +42,14 @@ Déployer une base de données MySQL sur AWS RDS en utilisant uniquement les res
 
 ---
 
-# Étape 4 — Choisir le template Free Tier
+# Étape 4 : Choisir le template Free Tier
 
 1. Sélectionner :
    - **Free tier**
 
 ---
 
-# Étape 5 — Configurer l’instance
+# Étape 5 : Configurer l’instance
 
 ## DB instance identifier
 
