@@ -679,7 +679,7 @@ EC2-EU-Regions-Only
 Description :
 
 ```txt
-Limite EC2 aux régions EU uniquement (Paris et Irlande)
+Limite EC2 aux regions EU uniquement Paris et Irlande
 ```
 
 3. Create policy
