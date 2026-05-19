@@ -994,5 +994,3 @@ EC2 :
 8. Très économique : quelques centimes par mois pour un petit site
 9. Scalabilité automatique : peut gérer des millions de visiteurs
 10. Pas de serveur à maintenir : architecture serverless
-
-Félicitations ! Vous maîtrisez maintenant l'hébergement de sites web statiques sur S3.
