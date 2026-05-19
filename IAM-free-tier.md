@@ -931,44 +931,7 @@ Additional settings :
 - Prevent password reuse : 5 passwords
 
 4. Save changes
-
-## 8.2 Forcer la rotation des access keys
-
-Créons une policy CloudWatch Events pour détecter les vieilles clés.
-
-1. CloudWatch puis Rules puis Create rule
-2. Event Source : Schedule
-3. Fixed rate : 30 days
-4. Targets : SNS topic
-5. Créez un topic : old-access-keys-alert
-
-Ou utilisez AWS CLI pour lister les clés anciennes :
-
-```bash
-aws iam list-access-keys --user-name api-user
-```
-
-Résultat :
-
-```json
-{
-    "AccessKeyMetadata": [
-        {
-            "UserName": "api-user",
-            "AccessKeyId": "AKIAIOSFODNN7EXAMPLE",
-            "Status": "Active",
-            "CreateDate": "2026-05-19T10:30:00Z"
-        }
-    ]
-}
-```
-
-Pour désactiver une clé ancienne :
-
-```bash
-aws iam update-access-key --user-name api-user --access-key-id AKIAIOSFODNN7EXAMPLE --status Inactive
-```
-
+   
 # Étape 9 : Activer MFA sur les utilisateurs IAM
 
 ## 9.1 Activer MFA pour admin-user
